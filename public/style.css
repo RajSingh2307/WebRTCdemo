@@ -1,0 +1,134 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 500px;
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 14px;
+    text-align: center;
+}
+
+h1 {
+    color: #60a5fa;
+}
+
+.status {
+    margin: 25px 0;
+    padding: 15px;
+    background: #334155;
+    border-radius: 8px;
+}
+
+#status {
+    font-weight: bold;
+    color: #facc15;
+}
+
+.chat-box {
+    text-align: left;
+}
+
+#messages {
+    height: 150px;
+    overflow-y: auto;
+    background: #0f172a;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    margin-bottom: 12px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+.container {
+    max-width: 900px;
+}
+
+.video-section {
+    margin: 25px 0;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.video-box {
+    background: #0f172a;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+video {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background: black;
+    display: block;
+}
+
+.video-box p {
+    margin: 10px;
+}
+
+#startCameraButton {
+    margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
+}
+#startCallButton {
+    margin-top: 10px;
+    background: #16a34a;
+}
+
+#startCallButton:hover {
+    background: #15803d;
+}
+
+#callStatus {
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

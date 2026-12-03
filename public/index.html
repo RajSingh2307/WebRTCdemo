@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConnectNow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>ConnectNow</h1>
+        <p>Your own real-time communication platform</p>
+
+        <!-- WebSocket connection status -->
+        <div class="status">
+            Connection:
+            <span id="status">Connecting...</span>
+        </div>
+
+        <!-- Meeting room -->
+        <div class="room-box">
+            <h3>Join a Meeting</h3>
+
+            <input
+                type="text"
+                id="roomInput"
+                placeholder="Enter meeting ID"
+            >
+
+            <button id="joinButton">Join Meeting</button>
+
+            <p id="roomStatus">Not in a meeting</p>
+        </div>
+
+        <!-- Video meeting -->
+        <div class="video-section">
+
+            <h3>Video Meeting</h3>
+
+            <div class="video-grid">
+
+                <div class="video-box">
+                    <video id="localVideo" autoplay playsinline muted></video>
+                    <p>You</p>
+                </div>
+
+                <div class="video-box">
+                    <video id="remoteVideo" autoplay playsinline></video>
+                    <p>Participant</p>
+                </div>
+
+            </div>
+
+            <button id="startCameraButton">
+                Start Camera
+            </button>
+
+            <button id="startCallButton">
+                Start Call
+            </button>
+
+            <p id="callStatus">Call not connected</p>
+
+        </div>
+
+        <!-- Meeting chat -->
+        <div class="chat-box">
+
+            <h3>Meeting Chat</h3>
+
+            <div id="messages"></div>
+
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="Type a message..."
+            >
+
+            <button id="sendButton">Send Message</button>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
